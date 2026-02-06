@@ -1,0 +1,13 @@
+{
+  "name": "word-to-pdf-online",
+  "version": "1.0.0",
+  "description": "Free online Word to PDF converter. Convert DOCX and DOC files to PDF instantly in your browser.",
+  "homepage": "https://wordtopdfonline.net",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsvvsolsllc/word-to-pdf-online"
+  },
+  "keywords": ["word-to-pdf","docx-to-pdf","doc-to-pdf","word-converter","free-converter"],
+  "author": "JSVV SOLS LLC",
+  "license": "MIT"
+}
